@@ -1,0 +1,11 @@
+{
+  "Name": "Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease - NeuralReport",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "stg-w6-s20",
+      "Version": "1.0.0"
+    }
+  ]
+}

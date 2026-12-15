@@ -1,0 +1,11 @@
+{
+  "dataset_title": "Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease",
+  "source_id": "10.5281/zenodo.4316608",
+  "source_url": "https://doi.org/10.5281/zenodo.4316608",
+  "doi": "10.5281/zenodo.4316608",
+  "recording_hours": 0.5,
+  "n_subjects": 3,
+  "modality": "eeg",
+  "builder_lane": "stg-w6-s20",
+  "slug": "10.5281_zenodo.4316608"
+}
