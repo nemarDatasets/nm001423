@@ -21,7 +21,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite https://doi.org/10.5281/zenodo.4316608",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
   ]
