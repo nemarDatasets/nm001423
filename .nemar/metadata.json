@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease",
+  "description": "Resting-state high-density EEG recordings acquired with an EGI GES 300 system using 256 channels. The dataset includes healthy elderly participants, people with subjective cognitive impairment, people with mild cognitive impairment, and people with Alzheimer's disease. This BIDS conversion contains three participants with about 0.5 hours of continuous recordings in BrainVision format.",
+  "methods_description": "Continuous resting-state EEG recorded with a 256-channel EGI GES 300 high-density system, stored in BrainVision format (.vhdr/.vmrk/.eeg) with channel units in µV.",
+  "license": "cc-by-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Lazarou, Ioulietta": {
       "orcid": "0000-0001-5113-8366",
@@ -43,6 +48,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Alzheimer Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000544"
+    },
+    {
+      "term": "Cognitive Dysfunction",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D060825"
+    },
+    {
+      "term": "subjective cognitive impairment"
+    },
+    {
+      "term": "aging"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4316608",
@@ -60,14 +92,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease",
-  "license": "cc-by-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "441 MB (4 files)"
   ],
@@ -80,31 +109,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Resting-state high-density EEG recordings acquired with an EGI GES 300 system using 256 channels. Participants include healthy elderly individuals, people with subjective cognitive impairment, people with mild cognitive impairment, and people with Alzheimer's disease. This BIDS conversion contains a subset of 3 participants (about 0.5 hours of data) in BrainVision format.",
-  "methods_description": "Continuous resting-state EEG recorded with an EGI GES 300 high-density system with 256 channels, stored in BrainVision format (.vhdr/.vmrk/.eeg) with per-recording channel and sampling frequency metadata.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "Alzheimer Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000544"
-    },
-    {
-      "term": "Cognitive Dysfunction",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D060825"
-    },
-    {
-      "term": "aging"
-    }
-  ],
-  "source_hash": "af984d69af47bfabe77d300fc093a7626ea527e0ccaa7e87f2df0a8042c21983"
+  "source_hash": "a68ac61c6da2da2cefda827813df8219be726d088c2e53ebad1d1a7276de20a2"
 }
