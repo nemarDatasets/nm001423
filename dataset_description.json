@@ -2,7 +2,7 @@
   "Name": "Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "License": "cc-by-4.0",
+  "License": "CC-BY-4.0",
   "Authors": [
     "Lazarou, Ioulietta",
     "Georgiadis, Kostas",
@@ -20,9 +20,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite https://doi.org/10.5281/zenodo.4316608",
-  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite Lazarou et al., \"Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease\" (Zenodo, https://doi.org/10.5281/zenodo.4316608). Note: this NEMAR release is a 3-participant subset.",
+  "Version": "1.0.2",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "The study was carried out in accordance with the Declaration of Helsinki and received approval by the Scientific and Ethics Committee of GAADRD (No56_27/11/2016), and written informed consent was obtained from all participants prior to their participation in the study. (Source: Zenodo 10.5281/zenodo.4316608)"
   ]
 }
