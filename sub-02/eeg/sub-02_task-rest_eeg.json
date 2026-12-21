@@ -1,11 +1,19 @@
 {
   "TaskName": "rest",
-  "Manufacturer": "n/a",
+  "Manufacturer": "EGI",
+  "ManufacturersModelName": "GES 300 (EGI 300 Geodesic EEG system)",
   "SamplingFrequency": 250.0,
   "PowerLineFrequency": 50,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "Bandpass": {
+      "FilterType": "5th-order Butterworth IIR",
+      "LowCutoff": "0.3 Hz",
+      "HighCutoff": "30 Hz",
+      "Software": "Net Station 4.3 (EGI)"
+    }
+  },
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
+  "EEGReference": "Recorded relative to a vertex reference electrode (Cz); the source describes average re-referencing during preprocessing but does not state whether the sample files are average-referenced",
   "EEGChannelCount": 257,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
