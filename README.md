@@ -14,6 +14,14 @@ This NEMAR BIDS-EEG release is a **three-participant subset** (`sub-01`, `sub-02
 - **Sampling rate:** 250 Hz (`*_eeg.json`)
 - **Recording length:** Each release recording is 600 s long (150,000 samples per channel at 250 Hz; each `.eeg` file holds 154,200,000 bytes, i.e. 257 channels x 150,000 samples x 4-byte float). The source describes fifteen-minute resting recordings ("Fifteen-minute resting EEG activity was recorded for all the participants", with eyes-open and eyes-closed periods of "at least 2–3 min for each period"). The four public source sample files are named as filtered and segmented (`.fil.seg..mat`), and the source does not state which portion of the fifteen-minute recording they contain.
 
+## Source Preprocessing
+
+The source describes this preprocessing (verbatim from Zenodo `10.5281/zenodo.4316608`):
+
+> In detail, the HD-EEG data were analyzed offline in order to detect any artifact, as well as to conduct pre-processing (filtering, segmentation, bad channel replacement) using Net Station 4.3 software (EGI). HD-EEG data were initially filtered with a 5th-order bandpass Butterworth IIR filter of 0.3–30 Hz. Once the segmentation was completed, the detection of artifacts was performed by using the Net Station artifact detection tool for the automatic detection of excessive eye blinking and movement. Afterward, the signals were baseline corrected using 200 msec before the start of the experiment period and average re-referenced to transform them into reference-independent values.
+
+The release data are converted from those preprocessed source sample files (named `.fil.seg`), not from unprocessed recordings. The source states that the signals were recorded relative to a vertex reference electrode (Cz) with AFz as ground; it does not state separately which of the steps above (artifact detection, baseline correction, average re-reference) are included in the four sample files.
+
 ## Ethics
 
 Source ethics approval and informed consent (verbatim from Zenodo `10.5281/zenodo.4316608`):
