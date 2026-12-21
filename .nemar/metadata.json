@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease",
-  "description": "A three-participant subset of a resting-state high-density EEG dataset recorded with an EGI GES 300 system (256 channels plus reference) in healthy elders, people with subjective or mild cognitive impairment, and people with Alzheimer's disease. The recordings are filtered and segmented sample files converted to BIDS from a public Zenodo archive. Each recording is 600 s at 250 Hz.",
-  "methods_description": "Resting-state HD-EEG was recorded with an EGI GES 300 system (257 channels, vertex Cz reference, AFz ground), with eyes-open and eyes-closed periods. Source data were preprocessed in Net Station 4.3: 0.3-30 Hz Butterworth bandpass filtering, segmentation, artifact detection, baseline correction and average re-referencing. Files were converted to BrainVision format at 250 Hz.",
+  "description": "A three-participant subset of a high-density resting-state EEG dataset recorded with an EGI GES 300 system (256 channels plus reference) in healthy elders, people with subjective or mild cognitive impairment, and people with Alzheimer's disease. The recordings are converted to BIDS from the public Zenodo sample files and are preprocessed (filtered and segmented). The full study involved a clinical cohort of 230 participants recruited at GAADRD / U.H. AHEPA.",
+  "methods_description": "Resting-state EEG was recorded with an EGI GES 300 high-density system (257 channels, 250 Hz), with a vertex (Cz) reference and AFz ground. Source preprocessing in Net Station 4.3 included 0.3-30 Hz 5th-order Butterworth bandpass filtering, segmentation, automatic artifact detection, bad channel replacement, baseline correction and average re-referencing. Release recordings are 600 s each, converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,9 +69,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D060825"
     },
     {
-      "term": "mild cognitive impairment"
-    },
-    {
       "term": "aging"
     }
   ],
@@ -110,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "094db607384a0378d9ea22235e2550b55516bd45139951d61cad9c9b077e615f"
+  "source_hash": "b1fe7f8f054bb81ebdbd7b6145c76e54595a269bcf3ee4f6f1c5a974e4a1c6ca"
 }
