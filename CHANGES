@@ -2,6 +2,7 @@
   - Clarified in README.md and dataset_description.json that this release is a 3-participant subset of the 4 sample files deposited on Zenodo (from the 230-participant cohort), without adding participant-level diagnoses or identifiers.
   - Replaced unsupported ethics-exemption statement with verbatim GAADRD Scientific and Ethics Committee approval (No56_27/11/2016) and written consent from Zenodo 10.5281/zenodo.4316608.
   - Normalized License to SPDX CC-BY-4.0 with official LICENSE text, added File layout section, and bumped Version to 1.0.2.
+  - 2026-12-21: README states the 600 s recording length against the source's fifteen-minute recordings, the unrecorded sample-file selection and the source preprocessing (quoted); sidecars carry the source's filter, reference and EGI GES 300 system.
 
 1.0.1	2026-12-16
   - Added verbatim LICENSE file matching dataset_description.json (cc-by-4.0).
