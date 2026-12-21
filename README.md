@@ -4,7 +4,7 @@
 
 This NEMAR BIDS-EEG release is a **three-participant subset** (`sub-01`, `sub-02`, `sub-03`; 3 continuous resting-state EEG recordings, 0.5000 hours total) converted from the public Zenodo repository *"Resting-State High-Density EEG using EGI GES 300 with 256 Channels of Healthy Elders, People with Subjective and Mild Cognitive Impairment and Alzheimer's Disease"* (https://doi.org/10.5281/zenodo.4316608, Version 1, `CC-BY-4.0`).
 
-- **Scope vs. full study:** While the study description on Zenodo describes a full clinical cohort of 230 participants recruited at GAADRD / U.H. AHEPA, the public Zenodo archive (`10.5281/zenodo.4316608`) provides four sample `.mat` resting-state recordings. This BIDS release converts three of those four sample files (`sub-01`, `sub-02`, `sub-03`; 1 recording per participant, 257 channels at 250 Hz in BrainVision `.vhdr`/`.vmrk`/`.eeg` format) and omits the fourth sample file. No participant-level diagnoses or source clinical identifiers are included in the BIDS participant table.
+- **Scope vs. full study:** While the study description on Zenodo describes a full clinical cohort of 230 participants recruited at GAADRD / U.H. AHEPA, the public Zenodo archive (`10.5281/zenodo.4316608`) provides four sample `.mat` resting-state recordings. This BIDS release converts three of those four sample files (`sub-01`, `sub-02`, `sub-03`; 1 recording per participant, 257 channels at 250 Hz in BrainVision `.vhdr`/`.vmrk`/`.eeg` format) and omits the fourth sample file. No selection rule for the three converted files, and no reason for omitting the fourth, is recorded in the source or in this release. No participant-level diagnoses or source clinical identifiers are included in the BIDS participant table.
 
 ## Channels and Acquisition
 
@@ -12,6 +12,7 @@ This NEMAR BIDS-EEG release is a **three-participant subset** (`sub-01`, `sub-02
 - **Recordings:** 3 continuous BrainVision EEG recordings (`task-rest`, 0.5000 h total)
 - **Channels:** 257 channels per recording (EGI GES 300 high-density EEG, units `µV`, listed in `*_channels.tsv`)
 - **Sampling rate:** 250 Hz (`*_eeg.json`)
+- **Recording length:** Each release recording is 600 s long (150,000 samples per channel at 250 Hz; each `.eeg` file holds 154,200,000 bytes, i.e. 257 channels x 150,000 samples x 4-byte float). The source describes fifteen-minute resting recordings ("Fifteen-minute resting EEG activity was recorded for all the participants", with eyes-open and eyes-closed periods of "at least 2–3 min for each period"). The four public source sample files are named as filtered and segmented (`.fil.seg..mat`), and the source does not state which portion of the fifteen-minute recording they contain.
 
 ## Ethics
 
